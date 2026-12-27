@@ -1,0 +1,27 @@
+name: Atualizar atividade do perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia às 6h17 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Desenhar as contribuições
+        run: node .github/scripts/atividade.mjs "${{ github.repository_owner }}" assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Salvar se mudou
+        run: |
+          git diff --quiet -- assets && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza a atividade do perfil" -- assets
+          git push
