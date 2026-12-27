@@ -5,7 +5,7 @@ Lidero um almoxarifado de manutenção e crio sistemas web full stack para os pr
 ## O que tem no estoque
 
 <p align="center">
-<img src="assets/gera-orcamentos.svg" width="405" alt="Gera Orçamentos: orçamentos para autônomos e pequenas empresas, com PDF e envio por WhatsApp. Python, FastAPI e PostgreSQL. Código privado.">
+<a href="https://www.geraorcamentos.com.br"><img src="assets/gera-orcamentos.svg" width="405" alt="Gera Orçamentos: orçamentos para autônomos e pequenas empresas, com PDF e envio por WhatsApp. Python, FastAPI e PostgreSQL. Código privado. Abre o site."></a>
 <a href="https://github.com/GabrielRibeiro9/jobble"><img src="assets/jobble.svg" width="405" alt="Jobble: conecta clientes a prestadores de serviço, com um app para cada lado. Projeto em equipe. Flutter, NestJS e PostgreSQL."></a>
 <a href="https://github.com/GabrielRibeiro9/biolink-stack"><img src="assets/biolink.svg" width="405" alt="Biolink: logística reversa de óleo de cozinha usado, projeto em equipe na FHO. TypeScript, Next.js e Prisma."></a>
 <img src="assets/manutencao.svg" width="405" alt="Gestão de manutenção: ordens de serviço, escalas, custos e relatórios. React, Fastify, Prisma e PostgreSQL. Código privado.">
